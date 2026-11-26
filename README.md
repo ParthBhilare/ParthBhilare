@@ -17,7 +17,7 @@ My background mixes business and tech: a BBA in International Business, business
 - **Tools:** Git, GitHub, Maven, Postman, MySQL
 
 ## 📂 Projects
-- 🛒 **Full-Stack E-Commerce App**: Java 17, Spring Boot, MySQL and React, with JWT login and Razorpay payments
+- 🛒 **Full-Stack E-Commerce App** (team project): built the React admin dashboard for a Spring Boot + MySQL online shop
 - 🎓 **MSc Dissertation**: Python pipeline using the TikTok Research API to analyse regulatory disclaimers in UK finance content, with ANOVA and network analysis
 
 ## 📫 Connect
