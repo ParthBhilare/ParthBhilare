@@ -10,11 +10,11 @@ My background mixes business and tech: a BBA in International Business, business
 - 🎯 Looking for graduate / junior roles in Cloud Support, DevOps and Software Engineering in the UK
 
 ## 🛠 Skills
-**Languages:** Java, Python, JavaScript, SQL
-**Back end:** Spring Boot, Spring Security, REST APIs, JWT
-**Front end:** React, Redux, HTML, CSS
-**Data:** pandas, SciPy, Matplotlib, NetworkX
-**Tools:** Git, GitHub, Maven, Postman, MySQL
+- **Languages:** Java, Python, JavaScript, SQL
+- **Back end:** Spring Boot, Spring Security, REST APIs, JWT
+- **Front end:** React, Redux, HTML, CSS
+- **Data:** pandas, SciPy, Matplotlib, NetworkX
+- **Tools:** Git, GitHub, Maven, Postman, MySQL
 
 ## 📂 Projects
 - 🛒 **Full-Stack E-Commerce App**: Java 17, Spring Boot, MySQL and React, with JWT login and Razorpay payments
